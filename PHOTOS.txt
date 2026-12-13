@@ -1,0 +1,11 @@
+Industrial photos bundled locally in the photos/ folder (optimised JPGs).
+Source: Wikimedia Commons — see credits.html for author and licence of each.
+These illustrate equipment types; they are not Pooja Enterprises installations.
+To use your own photo, replace the file in photos/ keeping the same name.
+
+photos/switchgear-lineup.jpg      LT switchgear panelboard lineup
+photos/panel-inspection.jpg       Electrical switchgear / panel lineup
+photos/copper-busbars.jpg         Copper busbar joints
+photos/motor-control-busbars.jpg  Copper busbars in motor control panel
+photos/busduct-trunking.jpg       Busduct / busbar trunking system
+photos/lt-panel-busbar.jpg        Colour-coded busbars in an LT panel
